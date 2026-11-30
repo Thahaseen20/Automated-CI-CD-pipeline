@@ -10,7 +10,7 @@ select = ["E", "F", "I", "B", "UP"]
 
 [tool.coverage.run]
 source = ["tasks"]
-omit = ["*/migrations/*", "*/tests/*"]
+omit = ["*/migrations/*", "*/tests/*", "*/tests.py"]
 
 [tool.coverage.report]
 fail_under = 85
